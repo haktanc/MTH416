@@ -39,3 +39,6 @@ Thumbs.db
 /results/models/*
 !/results/models/.gitkeep
 /results/cache/
+
+# Local study guides and translations
+/study_materials/
